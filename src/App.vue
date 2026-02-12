@@ -29,7 +29,7 @@ const steps = [
 
 <template>
   <div class="min-h-screen bg-slate-50 text-slate-900 selection:bg-indigo-100 selection:text-indigo-700">
-    <main class="container mx-auto px-6 py-20 max-w-5xl">
+    <main class="container mx-auto px-4 sm:px-6 py-10 md:py-20 max-w-5xl">
       <!-- Header Section -->
       <section class="text-center mb-16 relative">
         <div class="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-64 bg-indigo-500/5 blur-[100px] pointer-events-none"></div>
@@ -39,7 +39,7 @@ const steps = [
           <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest">Premium TikTok Downloader</span>
         </div>
         
-        <h1 class="text-4xl md:text-6xl font-black mb-6 tracking-tight text-slate-900 leading-tight">
+        <h1 class="text-3xl sm:text-4xl md:text-6xl font-black mb-6 tracking-tight text-slate-900 leading-tight">
           Tải Video TikTok <br />
           <span class="bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent italic">
             Hàng Loạt Không Logo

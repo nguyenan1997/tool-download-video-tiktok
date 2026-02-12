@@ -130,12 +130,14 @@ const clearAll = () => {
           class="w-full h-32 bg-slate-50 border border-slate-100 rounded-xl p-4 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-300 focus:bg-white transition-all resize-none mb-4"
         ></textarea>
         
-        <div class="flex justify-between items-center">
-          <p class="text-xs text-slate-400 italic">Hỗ trợ link video, link mobile, và dán nhiều link cùng lúc.</p>
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p class="text-xs text-slate-400 italic text-center sm:text-left">
+            Hỗ trợ link video, link mobile, và dán nhiều link cùng lúc.
+          </p>
           <button 
             @click="parseLinks"
             :disabled="!isValidInput"
-            class="flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed text-white px-6 py-3 rounded-xl font-bold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-indigo-200"
+            class="w-full sm:w-auto flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed text-white px-8 py-3.5 rounded-xl font-bold transition-all hover:scale-[1.02] active:scale-95 shadow-lg shadow-indigo-200"
           >
             <span>Phân tích Link</span>
             <ListVideo :size="18" />
@@ -145,8 +147,8 @@ const clearAll = () => {
     </div>
 
     <!-- Actions Bar -->
-    <div v-if="videos.length" class="flex justify-between items-center mb-6 px-2">
-      <div class="flex items-center gap-4">
+    <div v-if="videos.length" class="flex flex-col sm:flex-row justify-between items-center mb-6 px-2 gap-4">
+      <div class="flex items-center justify-between w-full sm:w-auto gap-4">
         <h3 class="text-xl font-bold flex items-center gap-2 text-slate-800">
           Danh sách <span class="bg-indigo-50 px-2 py-0.5 rounded-lg text-indigo-600 text-sm font-mono">{{ videos.length }}</span>
         </h3>
@@ -161,7 +163,7 @@ const clearAll = () => {
       <button 
         @click="downloadAll"
         v-if="videos.some(v => v.status === 'ready')"
-        class="flex items-center gap-2 bg-slate-900 text-white px-5 py-2.5 rounded-full font-bold text-sm hover:bg-black transition-all hover:shadow-xl active:scale-95 transition-all"
+        class="w-full sm:w-auto flex items-center justify-center gap-2 bg-slate-900 text-white px-6 py-3 rounded-full font-bold text-sm hover:bg-black transition-all hover:shadow-xl active:scale-95"
       >
         <Download :size="16" /> Tải về tất cả (HD)
       </button>

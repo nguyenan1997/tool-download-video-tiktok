@@ -41,9 +41,9 @@ const downloadSingle = async () => {
 </script>
 
 <template>
-  <div class="group relative overflow-hidden flex items-center gap-6 bg-white border border-slate-100 p-4 rounded-2xl hover:border-indigo-200 hover:shadow-lg transition-all">
+  <div class="group relative overflow-hidden flex items-center gap-3 sm:gap-6 bg-white border border-slate-200/60 p-3 sm:p-4 rounded-2xl hover:border-indigo-200 hover:shadow-xl transition-all duration-300">
     <!-- Thumbnail -->
-    <div class="relative h-24 w-24 flex-shrink-0 overflow-hidden rounded-xl bg-slate-100">
+    <div class="relative h-20 w-20 sm:h-24 sm:w-24 flex-shrink-0 overflow-hidden rounded-xl bg-slate-100 shadow-inner">
       <img 
         v-if="video.cover" 
         :src="video.cover" 
@@ -106,7 +106,7 @@ const downloadSingle = async () => {
       <button 
         v-if="video.status === 'ready'"
         @click="downloadSingle"
-        class="h-10 w-10 flex items-center justify-center rounded-full bg-indigo-50 text-indigo-600 hover:bg-indigo-600 hover:text-white transition-all transform hover:scale-110 active:scale-95"
+        class="h-9 w-9 sm:h-10 sm:w-10 flex items-center justify-center rounded-full bg-indigo-50 text-indigo-600 hover:bg-indigo-600 hover:text-white transition-all transform hover:scale-110 active:scale-95"
         title="Tải video này"
       >
         <Download :size="18" />
@@ -114,7 +114,7 @@ const downloadSingle = async () => {
       
       <button 
         @click="emit('remove')"
-        class="h-10 w-10 flex items-center justify-center rounded-full bg-slate-50 text-slate-400 hover:bg-red-50 hover:text-red-500 transition-all opacity-0 group-hover:opacity-100"
+        class="h-9 w-9 sm:h-10 sm:w-10 flex items-center justify-center rounded-full bg-slate-50 text-slate-400 hover:bg-red-50 hover:text-red-500 transition-all sm:opacity-0 group-hover:opacity-100"
         title="Xóa"
       >
         <Trash2 :size="18" />
